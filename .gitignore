@@ -1,0 +1,4 @@
+*.wal
+*.wal.*
+minisql
+minisql.exe
